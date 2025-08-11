@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Presupuesto de Compraventa de Coches</title>
+<style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    fieldset { margin-bottom: 20px; padding: 15px; }
+    label { display: block; margin: 10px 0 5px; }
+    input, select { width: 100%; padding: 5px; }
+    .presupuesto-final { font-weight: bold; font-size: 1.2em; margin-top: 10px; color: green; }
+    .error { color: red; font-size: 0.9em; }
+  </style>
+    <link rel="stylesheet" href="css/presupuesto.css">
+</head>
+<body>
+<h1>Formulario de Presupuesto - Compra de Coches</h1>
+<form id="formPresupuesto">
+<!-- Datos de contacto -->
+<fieldset>
+<legend>Datos de contacto</legend>
+<label for="nombre">Nombre:</label>
+<input id="nombre" maxlength="15" required="" type="text"/>
+<div class="error" id="errorNombre"></div>
+<label for="apellidos">Apellidos:</label>
+<input id="apellidos" maxlength="40" required="" type="text"/>
+<div class="error" id="errorApellidos"></div>
+<label for="telefono">Teléfono de contacto:</label>
+<input id="telefono" maxlength="9" required="" type="text"/>
+<div class="error" id="errorTelefono"></div>
+<label for="email">Correo electrónico:</label>
+<input id="email" required="" type="email"/>
+<div class="error" id="errorEmail"></div>
+</fieldset>
+<!-- Presupuesto -->
+<fieldset>
+<legend>Opciones de presupuesto</legend>
+<label for="producto">Producto (Vehículo):</label>
+<select id="producto" required="">
+<option disabled="" selected="" value="">Seleccione un coche</option>
+<option value="20000">Coche A - €20,000</option>
+<option value="25000">Coche B - €25,000</option>
+<option value="30000">Coche C - €30,000</option>
+</select>
+<label for="plazo">Plazo (meses):</label>
+<input id="plazo" max="60" min="1" required="" type="number"/>
+<label>Extras:</label>
+<input class="extra" id="extraGPS" type="checkbox" value="1000"/>
+<label for="extraGPS">GPS - €1,000</label>
+<input class="extra" id="extraAsientos" type="checkbox" value="1500"/>
+<label for="extraAsientos">Asientos de cuero - €1,500</label>
+<input class="extra" id="extraLuces" type="checkbox" value="2000"/>
+<label for="extraLuces">Luces LED - €2,000</label>
+<div class="presupuesto-final">
+        Presupuesto total: €<span id="presupuesto">0</span>
+</div>
+</fieldset>
+<!-- Condiciones -->
+<fieldset>
+<input id="condiciones" required="" type="checkbox"/>
+<label for="condiciones">Acepto las condiciones de privacidad</label>
+<button type="submit">Enviar presupuesto</button>
+<button type="reset">Resetear</button>
+</fieldset>
+</form>
+
+<script src="js/presupuesto.js"></script>    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+</html>

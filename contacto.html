@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contacto - Compraventa de Coches</title>
+<!-- Leaflet CSS -->
+<link href="https://unpkg.com/leaflet/dist/leaflet.css" rel="stylesheet"/>
+<!-- Leaflet Routing Machine CSS -->
+<link href="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.css" rel="stylesheet"/>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    #map {
+      height: 500px;
+      margin-top: 20px;
+    }
+    .contact-info {
+      margin-top: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input {
+      width: 100%;
+      padding: 5px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+<h1>Contacto - Compraventa de Coches</h1>
+<div class="contact-info">
+<h2>Datos de contacto</h2>
+<p><strong>Nombre:</strong> Toni</p>
+<p><strong>Apellidos:</strong> López Capella</p>
+<p><strong>Teléfono:</strong> 654011328</p>
+<p><strong>Email:</strong> <a href="mailto:tonibunnieyt@gmail.com">tonibunnieyt@gmail.com</a></p>
+<p><strong>Ubicación:</strong> Bétera, Valencia</p>
+</div>
+<div>
+<h3>Calcular ruta desde tu ubicación:</h3>
+<label for="origen">Introduce tu dirección o ciudad:</label>
+<input id="origen" placeholder="Ejemplo: Valencia, España" type="text"/>
+<button onclick="calcularRuta()">Calcular ruta</button>
+</div>
+<div id="map"></div>
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<!-- Leaflet Routing Machine JS -->
+<script src="https://unpkg.com/leaflet-routing-machine/dist/leaflet-routing-machine.min.js"></script>
+<!-- Esri Leaflet Geocoder (para buscar direcciones) -->
+<script src="https://unpkg.com/esri-leaflet"></script>
+<script src="https://unpkg.com/esri-leaflet-geocoder"></script>
+
+<script src="js/mapa.js"></script>    <script src="js/navbar.js"></script>
+    <script src="js/footer.js"></script>
+</body>
+</html>
